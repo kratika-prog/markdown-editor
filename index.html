@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Toolbar -->
+  <header class="toolbar">
+    <h1 class="logo">Markdown Studio</h1>
+    <div class="toolbar-buttons">
+      <button id="btn-bold" title="Bold (Ctrl+B)"><strong>B</strong></button>
+      <button id="btn-italic" title="Italic (Ctrl+I)"><em>I</em></button>
+      <button id="btn-heading" title="Heading">H1</button>
+      <button id="btn-link" title="Insert Link">Link</button>
+      <button id="btn-download" class="primary-btn">Download .md</button>
+    </div>
+  </header>
+
+  <!-- Split-Screen Workspace -->
+  <main class="workspace">
+    <!-- Left Pane: Editor -->
+    <section class="pane">
+      <div class="pane-header">EDITOR</div>
+      <textarea id="editor" placeholder="Type your markdown here... (e.g. # Hello World)"></textarea>
+    </section>
+
+    <!-- Right Pane: Live Preview -->
+    <section class="pane">
+      <div class="pane-header">LIVE PREVIEW</div>
+      <div id="preview" class="preview-content"></div>
+    </section>
+  </main>
+
+  <!-- Bottom Status Bar -->
+  <footer class="status-bar">
+    <span id="word-count">Words: 0</span>
+    <span id="char-count">Characters: 0</span>
+  </footer>
+
+  <!-- javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
